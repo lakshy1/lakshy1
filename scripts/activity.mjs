@@ -38,7 +38,7 @@ const { current, longest } = streaks(weeks.flat());
 // Colour steps come from quartiles, so one very busy day does not flatten the rest.
 const busy = weeks.flat().map((d) => d.count).filter(Boolean).sort((a, b) => a - b);
 const cuts = [0.25, 0.5, 0.75].map((q) => busy[Math.floor(q * busy.length)] ?? Infinity);
-const FILL = ['#1B1D24', '#3B1B57', '#5E2A8C', '#8A44C4', '#C99BEA'];
+const FILL = ['#1B1D24', '#10305F', '#1550A8', '#2A7FE8', '#6FD0FF'];
 const level = (n) => (n ? 1 + cuts.filter((c) => n > c).length : 0);
 
 const X0 = 72, Y0 = 236, STEP = 20;
@@ -59,8 +59,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role
   <desc id="d">${current} day streak now, longest streak ${longest} days, ${cal.totalContributions} contributions in the last year.</desc>
   <defs>
     <radialGradient id="glow" cx="12%" cy="100%" r="60%">
-      <stop offset="0" stop-color="#7621B0" stop-opacity=".4"/>
-      <stop offset="1" stop-color="#7621B0" stop-opacity="0"/>
+      <stop offset="0" stop-color="#1F5BFF" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#1F5BFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <style>
