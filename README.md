@@ -2,6 +2,8 @@
 
 I lead product innovation at [Aconic Technologies](https://aconictechnologies.com), where I take a product from a blank page to something shipped: the roadmap, the architecture, and the interface on top.
 
+**[See my portfolio →](https://lakshyaps.netlify.app/)**
+
 Most of what I build lives in private repositories, so here is the short version.
 
 <img src="./activity.svg" width="100%" alt="My GitHub activity over the last 12 months: current streak, longest streak, total contributions and a daily heatmap.">
@@ -14,6 +16,11 @@ Most of what I build lives in private repositories, so here is the short version
 | **[Atrium](https://atrium.aconictechnologies.com/)** | A multi-model AI workspace for companies. Claude and Gemini sit behind one set of access controls, with policy guardrails, audit trails and document export. |
 | **[Kanthast](https://kanthast.in/)** | Medical learning built around animation. Clinical concepts become short animated lessons with structured exam pathways, on web and Android. |
 | **[Talenzo](https://talenzo.aconictechnologies.com/)** | CRM, hiring and HR in one workspace, with deal pipelines, real-time chat, boards and a mobile app. |
+| **[ProdMap](https://prodmap.aconictechnologies.com/)** | A delivery workspace built around products. Each product gets its own releases, sprints, backlog, roadmap and team, with daily check-ins, customer feedback triage and AI whiteboards. |
+| **[Horizon](https://horizon.aconictechnologies.com/)** | An online whiteboard for teams. Start from a template, invite guests free by link, run retros with votes and a timer, and let the board assistant brainstorm, sort and summarize. |
+| **EvConnect** | Peer-to-peer EV charging for US residential and commercial communities. Hosts earn from private chargers, and drivers find, schedule and book sessions. |
+
+Each project has a full write-up with screenshots on [my portfolio](https://lakshyaps.netlify.app/).
 
 ## How I work
 
@@ -29,4 +36,4 @@ Most of what I build lives in private repositories, so here is the short version
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/lakshyasehgal/) · [X](https://x.com/Lakshya16727765)
+[Portfolio](https://lakshyaps.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/lakshyasehgal/) · [X](https://x.com/Lakshya16727765)
