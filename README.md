@@ -4,6 +4,8 @@ I lead product innovation at [Aconic Technologies](https://aconictechnologies.co
 
 Most of what I build lives in private repositories, so here is the short version.
 
+<img src="./activity.svg" width="100%" alt="My GitHub activity over the last 12 months: current streak, longest streak, total contributions and a daily heatmap.">
+
 ## What I've shipped
 
 | | |
